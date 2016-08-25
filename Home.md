@@ -49,6 +49,16 @@ Coming soon
 
 Coming soon
 
+### Dates and Date Formats
+
+Coming soon
+- ==> TO_CHAR/TO_DATE
+- ==> No "guessing" format. Specific default. Can can changes with functions.
+
+### Upper/Mixed Case
+
+Coming soon
+
 ### ??? (template)
 
 Coming soon
