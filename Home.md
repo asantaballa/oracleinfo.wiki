@@ -15,8 +15,8 @@ Oracle stored procedure do not return result sets. Ever.
 When a stored procedure is returning a set of data what it actually does is open a cursor with a select. Then it returns that cursor back to the caller who can then used the cursor to get the actual results.
 
 ==> Client print of refcursor
-- Fat bar concatenation printing
-- ADO net dataset fill handles magically
+==> Fat bar concatenation printing
+==> ADO net dataset fill handles magically
 
 ### Length of Identifiers
 
@@ -25,7 +25,7 @@ Coming soon
 ### INFORMATION_SCHEMA
 
 Coming soon
-- Not installed by default
+==> Not installed by default
 
 ### TNSNames
 
@@ -38,13 +38,13 @@ Coming soon
 ### Numeric Formats
 
 Coming soon
-- No ints
+==> No ints
 
 ### Varchar/Varchar2
 
 Coming soon
 
-### ???
+### ??? (template)
 
 Coming soon
 
