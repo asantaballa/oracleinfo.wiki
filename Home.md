@@ -16,7 +16,7 @@ Oracle stored procedure do not return result sets. Ever.
 
 ### Length of Identifiers
 
-Coming soon
+In SQL Server the identifier length (table names and column names) is 128 which feels limitless because it's almost never hit. In Oracle the identifier length is 32. This is not really so restrictive, but just be aware I found myself hitting it a time or two when I was trying hard to follow self-imposed naming conventions for items.
 
 ### INFORMATION_SCHEMA
 
