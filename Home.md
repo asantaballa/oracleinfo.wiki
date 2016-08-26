@@ -12,6 +12,8 @@ In Oracle you cannot Order By on a data time that is not in the select list.
 
 Oracle stored procedure do not return result sets. Ever.
 
+[[Result Sets/Ref Cursors|refcursor]]
+
 When a stored procedure is returning a set of data what it actually does is open a cursor with a select. Then it returns that cursor back to the caller who can then used the cursor to get the actual results.
 
 You can "[print](http://stackoverflow.com/questions/8610495/how-to-see-refcursor-result-output-in-oracle-sql-developer)" the results, but this depends on [[client|clients]]. For SQL Developer...
