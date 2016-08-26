@@ -49,11 +49,17 @@ Coming soon
 
 Coming soon
 
-### ??? (template)
-
-Coming soon
-
 ### Packages
 
 Coming soon
 - ==> Package vs Package Body
+
+### IDs/Sequences
+
+Coming soon
+- ==> Sequences can be used for other purposes
+
+### ??? (template)
+
+Coming soon
+
