@@ -12,9 +12,7 @@ In Oracle you cannot Order By on a data time that is not in the select list.
 
 ### Result Sets (refcursor)
 
-Oracle stored procedure do not return result sets. Ever.
-
-[[Result Sets/Ref Cursors|refcursor]]
+Oracle stored procedure do not return result sets. Ever. See [[Result Sets/Ref Cursors|refcursor]].
 
 ### Length of Identifiers
 
