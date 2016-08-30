@@ -23,7 +23,7 @@ In SQL Server the identifier length (table names and column names) is 128 which 
 
 ### INFORMATION_SCHEMA
 
-Oracle does in fact have the [ANSI standard INFORMATION_SCHEMA tables](https://en.wikipedia.org/wiki/Information_schema). But in contrast with SQL server they are not installed by default. So it is much more likely that you will find database without the tables. Oracle naturally does have as rich a set of [object description tables](https://www.techonthenet.com/oracle/sys_tables/) as SQL server.
+Oracle does in fact have the [ANSI standard INFORMATION_SCHEMA tables](https://en.wikipedia.org/wiki/Information_schema)){:target="_blank"}. But in contrast with SQL server they are not installed by default. So it is much more likely that you will find database without the tables. Oracle naturally does have as rich a set of [object description tables](https://www.techonthenet.com/oracle/sys_tables/) as SQL server.
 
 ### TNSNames
 
