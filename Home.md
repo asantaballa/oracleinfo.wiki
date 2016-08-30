@@ -11,7 +11,7 @@ Note: There's a wealth of stuff that Oracle has that have no SQL Server counterp
 
 ### Order by/ Select
 
-In Oracle you cannot Order By on a data time that is not in the select list.
+In Oracle you cannot Order By on a data item that is not in the select list.
 
 ### Result Sets (refcursor)
 
