@@ -4,6 +4,8 @@ In moving from SQL Server to Oracle there are several translation (and unlearnin
 
 Note: There's a wealth of stuff that Oracle has that have no SQL Server counterpart. Not mentioning here just because this is more geared to make the move from SQL Server to Oracle easier. The other may be part of a future wiki ;-)
 
+### Special Subjects
+
 [[Clients|clients]]  
 [[SQL Developer to Excel|SqlDeveloperToExcel]]
 
