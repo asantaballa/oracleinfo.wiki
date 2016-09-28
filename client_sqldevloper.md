@@ -12,4 +12,5 @@ You can change this in preferences:
 * Save and close the dialog, done!
 
 ![???](http://res.cloudinary.com/dya58bytc/image/upload/v1475079645/Oracle_001_ia2snr.jpg)
+![???](http://res.cloudinary.com/dya58bytc/image/upload/v1475079768/Oracle_002_nmbko8.jpg)
 
