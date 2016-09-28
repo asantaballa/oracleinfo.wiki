@@ -11,4 +11,5 @@ You can change this in preferences:
 * From the list of NLS parameters, enter DD-MON-RR HH24:MI:SS into the Date Format field.
 * Save and close the dialog, done!
 
+![???](http://res.cloudinary.com/dya58bytc/image/upload/v1475079645/Oracle_001_ia2snr.jpg)
 
