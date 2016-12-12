@@ -2,7 +2,7 @@
 
 In moving from SQL Server to Oracle there are several translation (and unlearning) steps. These sound worth documenting both for personal reference and for sharing if useful.
 
-Note: There's a wealth of stuff that Oracle has that have no SQL Server counterpart. Not mentioning here just because this is more geared to make the move from SQL Server to Oracle easier. The other may be part of a future wiki ;-)
+Note: There's a wealth of stuff in Oracle that has no SQL Server counterpart. Not mentioning here just because this is more geared to make the move from SQL Server to Oracle easier. The other may be part of a future wiki ;-)
 
 ### Special Subjects
 
